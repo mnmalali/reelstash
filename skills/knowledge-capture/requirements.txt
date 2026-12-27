@@ -1,0 +1,3 @@
+# Two extractors only. Install in the isolated ReelStash environment.
+yt-dlp[default]>=2025.11.12
+scrapling[fetchers]>=0.4,<1

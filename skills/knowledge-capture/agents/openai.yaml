@@ -1,0 +1,4 @@
+interface:
+  display_name: "Knowledge Capture"
+  short_description: "Capture links as reusable local knowledge"
+  default_prompt: "Use Knowledge Capture to analyze this link and save reusable knowledge in my local library."
